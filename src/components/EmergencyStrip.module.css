@@ -1,0 +1,15 @@
+.strip {
+  background: linear-gradient(90deg, #e84393, #c0166e);
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 14px;
+  color: white;
+  font-weight: 500;
+}
+
+.strip span {
+  font-size: 20px;
+}
